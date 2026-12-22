@@ -53,7 +53,7 @@ Descargadas el 22 de diciembre de 2026.
 
 Puedes reutilizar los gráficos, el informe y la ordenación de las tablas con licencia [CC BY 4.0](LICENSE.md), citando a Lugo Property y la fuente de los datos. Los datos originales son de la Generalitat de Catalunya y conservan sus condiciones de reutilización.
 
-Lo prepara [Lugo Property](https://www.lugoproperty.com/), una inmobiliaria familiar de Sant Andreu de Palomar. En la web hay más información [del barrio](https://www.lugoproperty.com/sant-andreu-de-palomar). Si encuentras un error, abre una *issue*.
+Lo prepara [Lugo Property](https://www.lugoproperty.com/), una inmobiliaria familiar de Sant Andreu de Palomar. Estas mismas cifras, explicadas para quien vende o compra, están en la [guía de precios de Sant Andreu](https://www.lugoproperty.com/guias/precio-vivienda-sant-andreu-de-palomar). Si encuentras un error, abre una *issue*.
 
 ---
 
@@ -67,4 +67,4 @@ A `datos/` hi ha les compravendes i els lloguers; a `graficos/`, els gràfics; a
 
 Fonts: Generalitat de Catalunya, Secretaria d'Habitatge, amb dades del Col·legi de Registradors (compravendes, fins al setembre de 2026) i de les fiances dipositades a l'Incasòl (lloguers, fins al juny de 2026). Descarregades el 22 de desembre de 2026.
 
-Pots reutilitzar els gràfics, l'informe i l'ordenació de les taules amb llicència [CC BY 4.0](LICENSE.md), citant Lugo Property i la font de les dades. Ho prepara [Lugo Property](https://www.lugoproperty.com/), una immobiliària familiar de Sant Andreu de Palomar.
+Pots reutilitzar els gràfics, l'informe i l'ordenació de les taules amb llicència [CC BY 4.0](LICENSE.md), citant Lugo Property i la font de les dades. Ho prepara [Lugo Property](https://www.lugoproperty.com/), una immobiliària familiar de Sant Andreu de Palomar. Les mateixes xifres, explicades, són a la [guia de preus de Sant Andreu](https://www.lugoproperty.com/guias/precio-vivienda-sant-andreu-de-palomar), en castellà.
