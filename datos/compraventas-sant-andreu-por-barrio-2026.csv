@@ -1,0 +1,160 @@
+ambito,codigo,nombre,periodo,tipo_periodo,vivienda,compraventas,superficie_media_m2_construidos,precio_medio_eur,precio_medio_eur_m2_construido
+ciudad,,Barcelona,2026-T1,trimestre,usada,3601,77.9,408293,5058.12
+ciudad,,Barcelona,2026-T1,trimestre,nueva libre,264,80.1,438369,5462.4
+ciudad,,Barcelona,2026-T1,trimestre,total,3877,78.0,410526,5088.14
+distrito,9,Distrito de Sant Andreu,2026-T1,trimestre,usada,318,72.1,276438,3868.5
+distrito,9,Distrito de Sant Andreu,2026-T1,trimestre,nueva libre,9,81.7,503632,6193.07
+distrito,9,Distrito de Sant Andreu,2026-T1,trimestre,total,327,72.4,284617,3952.19
+barrio,57,La Trinitat Vella,2026-T1,trimestre,usada,43,58.1,132595,2254.63
+barrio,57,La Trinitat Vella,2026-T1,trimestre,nueva libre,0,,,
+barrio,57,La Trinitat Vella,2026-T1,trimestre,total,43,58.1,132595,2254.63
+barrio,58,Baró de Viver,2026-T1,trimestre,usada,10,70.0,,
+barrio,58,Baró de Viver,2026-T1,trimestre,nueva libre,0,,,
+barrio,58,Baró de Viver,2026-T1,trimestre,total,10,70.0,,
+barrio,59,El Bon Pastor,2026-T1,trimestre,usada,37,66.8,213127,3046.59
+barrio,59,El Bon Pastor,2026-T1,trimestre,nueva libre,0,,,
+barrio,59,El Bon Pastor,2026-T1,trimestre,total,37,66.8,213127,3046.59
+barrio,60,Sant Andreu,2026-T1,trimestre,usada,110,83.1,335538,4318.19
+barrio,60,Sant Andreu,2026-T1,trimestre,nueva libre,4,78.8,532762,6665.02
+barrio,60,Sant Andreu,2026-T1,trimestre,total,114,83.0,343197,4409.33
+barrio,61,La Sagrera,2026-T1,trimestre,usada,51,68.0,307000,4651.24
+barrio,61,La Sagrera,2026-T1,trimestre,nueva libre,0,,,
+barrio,61,La Sagrera,2026-T1,trimestre,total,51,68.0,307000,4651.24
+barrio,62,El Congrés i els Indians,2026-T1,trimestre,usada,20,68.2,297898,4470.98
+barrio,62,El Congrés i els Indians,2026-T1,trimestre,nueva libre,2,90.0,,
+barrio,62,El Congrés i els Indians,2026-T1,trimestre,total,22,70.2,305225,4434.28
+barrio,63,Navas,2026-T1,trimestre,usada,47,67.9,275800,3987.16
+barrio,63,Navas,2026-T1,trimestre,nueva libre,3,80.0,555547,6944.33
+barrio,63,Navas,2026-T1,trimestre,total,50,68.8,305773,4304.0
+ciudad,,Barcelona,2026-T2,trimestre,usada,3525,77.6,415910,5157.51
+ciudad,,Barcelona,2026-T2,trimestre,nueva libre,595,72.1,400827,5381.5
+ciudad,,Barcelona,2026-T2,trimestre,total,4133,76.7,413370,5195.23
+distrito,9,Distrito de Sant Andreu,2026-T2,trimestre,usada,352,68.4,279137,4189.91
+distrito,9,Distrito de Sant Andreu,2026-T2,trimestre,nueva libre,98,74.9,479204,6437.82
+distrito,9,Distrito de Sant Andreu,2026-T2,trimestre,total,450,69.9,330207,4763.72
+barrio,57,La Trinitat Vella,2026-T2,trimestre,usada,38,65.6,164851,2657.9
+barrio,57,La Trinitat Vella,2026-T2,trimestre,nueva libre,0,,,
+barrio,57,La Trinitat Vella,2026-T2,trimestre,total,38,65.6,164851,2657.9
+barrio,58,Baró de Viver,2026-T2,trimestre,usada,12,73.2,,
+barrio,58,Baró de Viver,2026-T2,trimestre,nueva libre,0,,,
+barrio,58,Baró de Viver,2026-T2,trimestre,total,12,73.2,,
+barrio,59,El Bon Pastor,2026-T2,trimestre,usada,45,64.3,212663,3243.62
+barrio,59,El Bon Pastor,2026-T2,trimestre,nueva libre,0,,,
+barrio,59,El Bon Pastor,2026-T2,trimestre,total,45,64.3,212663,3243.62
+barrio,60,Sant Andreu,2026-T2,trimestre,usada,115,71.3,326961,4745.27
+barrio,60,Sant Andreu,2026-T2,trimestre,nueva libre,97,74.9,479204,6437.82
+barrio,60,Sant Andreu,2026-T2,trimestre,total,212,73.0,403477,5595.93
+barrio,61,La Sagrera,2026-T2,trimestre,usada,66,62.8,286556,4639.66
+barrio,61,La Sagrera,2026-T2,trimestre,nueva libre,0,,,
+barrio,61,La Sagrera,2026-T2,trimestre,total,66,62.8,286556,4639.66
+barrio,62,El Congrés i els Indians,2026-T2,trimestre,usada,38,70.0,285939,4219.96
+barrio,62,El Congrés i els Indians,2026-T2,trimestre,nueva libre,1,,,
+barrio,62,El Congrés i els Indians,2026-T2,trimestre,total,39,70.0,285939,4219.96
+barrio,63,Navas,2026-T2,trimestre,usada,38,74.0,312227,4372.08
+barrio,63,Navas,2026-T2,trimestre,nueva libre,0,,,
+barrio,63,Navas,2026-T2,trimestre,total,38,74.0,312227,4372.08
+ciudad,,Barcelona,2026-T3,trimestre,usada,3418,77.3,427830,5234.87
+ciudad,,Barcelona,2026-T3,trimestre,nueva libre,339,77.1,411580,5271.64
+ciudad,,Barcelona,2026-T3,trimestre,total,3788,77.2,426200,5238.56
+distrito,9,Distrito de Sant Andreu,2026-T3,trimestre,usada,281,70.5,300703,4274.93
+distrito,9,Distrito de Sant Andreu,2026-T3,trimestre,nueva libre,17,81.6,560279,6868.59
+distrito,9,Distrito de Sant Andreu,2026-T3,trimestre,total,298,71.2,318354,4451.3
+barrio,57,La Trinitat Vella,2026-T3,trimestre,usada,26,60.3,148222,2609.87
+barrio,57,La Trinitat Vella,2026-T3,trimestre,nueva libre,0,,,
+barrio,57,La Trinitat Vella,2026-T3,trimestre,total,26,60.3,148222,2609.87
+barrio,58,Baró de Viver,2026-T3,trimestre,usada,7,68.6,,
+barrio,58,Baró de Viver,2026-T3,trimestre,nueva libre,0,,,
+barrio,58,Baró de Viver,2026-T3,trimestre,total,7,68.6,,
+barrio,59,El Bon Pastor,2026-T3,trimestre,usada,32,61.1,201722,3338.44
+barrio,59,El Bon Pastor,2026-T3,trimestre,nueva libre,1,91.0,,
+barrio,59,El Bon Pastor,2026-T3,trimestre,total,33,62.0,198214,3261.21
+barrio,60,Sant Andreu,2026-T3,trimestre,usada,92,74.1,331655,4575.83
+barrio,60,Sant Andreu,2026-T3,trimestre,nueva libre,16,81.1,589047,7229.2
+barrio,60,Sant Andreu,2026-T3,trimestre,total,108,75.2,374554,5018.06
+barrio,61,La Sagrera,2026-T3,trimestre,usada,45,69.6,324270,4699.86
+barrio,61,La Sagrera,2026-T3,trimestre,nueva libre,0,,,
+barrio,61,La Sagrera,2026-T3,trimestre,total,45,69.6,324270,4699.86
+barrio,62,El Congrés i els Indians,2026-T3,trimestre,usada,40,72.9,326357,4477.76
+barrio,62,El Congrés i els Indians,2026-T3,trimestre,nueva libre,0,,,
+barrio,62,El Congrés i els Indians,2026-T3,trimestre,total,40,72.9,326357,4477.76
+barrio,63,Navas,2026-T3,trimestre,usada,39,75.8,336989,4540.6
+barrio,63,Navas,2026-T3,trimestre,nueva libre,0,,,
+barrio,63,Navas,2026-T3,trimestre,total,39,75.8,336989,4540.6
+distrito,9,Distrito de Sant Andreu,2025-04/2026-03,12 meses,usada,1208,71.9,272039,3802.02
+distrito,9,Distrito de Sant Andreu,2025-04/2026-03,12 meses,nueva libre,51,84.5,384752,4990.0
+distrito,9,Distrito de Sant Andreu,2025-04/2026-03,12 meses,total,1265,72.4,277563,3860.25
+barrio,57,La Trinitat Vella,2025-04/2026-03,12 meses,usada,153,61.0,136294,2261.42
+barrio,57,La Trinitat Vella,2025-04/2026-03,12 meses,nueva libre,3,165.0,363333,2440.8
+barrio,57,La Trinitat Vella,2025-04/2026-03,12 meses,total,156,63.2,141574,2265.59
+barrio,58,Baró de Viver,2025-04/2026-03,12 meses,usada,25,71.7,,
+barrio,58,Baró de Viver,2025-04/2026-03,12 meses,nueva libre,0,,,
+barrio,58,Baró de Viver,2025-04/2026-03,12 meses,total,25,71.7,,
+barrio,59,El Bon Pastor,2025-04/2026-03,12 meses,usada,152,66.8,200401,2909.95
+barrio,59,El Bon Pastor,2025-04/2026-03,12 meses,nueva libre,10,88.3,192375,2185.35
+barrio,59,El Bon Pastor,2025-04/2026-03,12 meses,total,162,68.1,199828,2858.19
+barrio,60,Sant Andreu,2025-04/2026-03,12 meses,usada,422,77.2,320849,4250.67
+barrio,60,Sant Andreu,2025-04/2026-03,12 meses,nueva libre,25,73.0,423440,6094.13
+barrio,60,Sant Andreu,2025-04/2026-03,12 meses,total,453,76.8,327195,4364.7
+barrio,61,La Sagrera,2025-04/2026-03,12 meses,usada,197,71.5,296383,4338.97
+barrio,61,La Sagrera,2025-04/2026-03,12 meses,nueva libre,2,64.0,,
+barrio,61,La Sagrera,2025-04/2026-03,12 meses,total,199,71.4,297127,4353.23
+barrio,62,El Congrés i els Indians,2025-04/2026-03,12 meses,usada,109,74.5,297574,4079.46
+barrio,62,El Congrés i els Indians,2025-04/2026-03,12 meses,nueva libre,6,91.2,425465,4710.52
+barrio,62,El Congrés i els Indians,2025-04/2026-03,12 meses,total,115,75.4,304882,4115.52
+barrio,63,Navas,2025-04/2026-03,12 meses,usada,150,70.9,298209,4308.81
+barrio,63,Navas,2025-04/2026-03,12 meses,nueva libre,5,80.0,541910,6773.88
+barrio,63,Navas,2025-04/2026-03,12 meses,total,155,71.2,307957,4407.41
+ciudad,,Barcelona,2025-07/2026-06,12 meses,usada,14176,78.6,408801,5005.82
+ciudad,,Barcelona,2025-07/2026-06,12 meses,nueva libre,1518,79.3,437052,5355.62
+ciudad,,Barcelona,2025-07/2026-06,12 meses,total,15770,78.6,411823,5043.24
+distrito,9,Distrito de Sant Andreu,2025-07/2026-06,12 meses,usada,1275,70.8,275020,3937.15
+distrito,9,Distrito de Sant Andreu,2025-07/2026-06,12 meses,nueva libre,132,77.8,456855,6047.23
+distrito,9,Distrito de Sant Andreu,2025-07/2026-06,12 meses,total,1409,71.5,296412,4185.39
+barrio,57,La Trinitat Vella,2025-07/2026-06,12 meses,usada,154,61.6,142570,2352.9
+barrio,57,La Trinitat Vella,2025-07/2026-06,12 meses,nueva libre,2,190.0,,
+barrio,57,La Trinitat Vella,2025-07/2026-06,12 meses,total,156,63.4,146892,2357.54
+barrio,58,Baró de Viver,2025-07/2026-06,12 meses,usada,33,72.2,,
+barrio,58,Baró de Viver,2025-07/2026-06,12 meses,nueva libre,0,,,
+barrio,58,Baró de Viver,2025-07/2026-06,12 meses,total,33,72.2,,
+barrio,59,El Bon Pastor,2025-07/2026-06,12 meses,usada,162,65.1,199716,2978.12
+barrio,59,El Bon Pastor,2025-07/2026-06,12 meses,nueva libre,6,75.8,166880,2288.41
+barrio,59,El Bon Pastor,2025-07/2026-06,12 meses,total,168,65.5,198453,2951.59
+barrio,60,Sant Andreu,2025-07/2026-06,12 meses,usada,426,76.3,326434,4415.5
+barrio,60,Sant Andreu,2025-07/2026-06,12 meses,nueva libre,115,75.4,469354,6305.19
+barrio,60,Sant Andreu,2025-07/2026-06,12 meses,total,543,76.0,360448,4865.24
+barrio,61,La Sagrera,2025-07/2026-06,12 meses,usada,230,68.7,297268,4531.28
+barrio,61,La Sagrera,2025-07/2026-06,12 meses,nueva libre,0,,,
+barrio,61,La Sagrera,2025-07/2026-06,12 meses,total,230,68.7,297268,4531.28
+barrio,62,El Congrés i els Indians,2025-07/2026-06,12 meses,usada,109,73.1,296017,4151.36
+barrio,62,El Congrés i els Indians,2025-07/2026-06,12 meses,nueva libre,5,92.0,402500,4413.96
+barrio,62,El Congrés i els Indians,2025-07/2026-06,12 meses,total,114,73.8,300276,4161.86
+barrio,63,Navas,2025-07/2026-06,12 meses,usada,161,71.2,303027,4410.07
+barrio,63,Navas,2025-07/2026-06,12 meses,nueva libre,4,80.0,555547,6944.33
+barrio,63,Navas,2025-07/2026-06,12 meses,total,165,71.3,310382,4483.88
+ciudad,,Barcelona,2025-10/2026-09,12 meses,usada,14142,77.6,412110,5096.87
+ciudad,,Barcelona,2025-10/2026-09,12 meses,nueva libre,1496,77.2,420920,5335.58
+ciudad,,Barcelona,2025-10/2026-09,12 meses,total,15735,77.5,413070,5122.66
+distrito,9,Distrito de Sant Andreu,2025-10/2026-09,12 meses,usada,1293,70.8,283096,4050.64
+distrito,9,Distrito de Sant Andreu,2025-10/2026-09,12 meses,nueva libre,128,76.4,486616,6400.7
+distrito,9,Distrito de Sant Andreu,2025-10/2026-09,12 meses,total,1422,71.4,306195,4317.36
+barrio,57,La Trinitat Vella,2025-10/2026-09,12 meses,usada,143,61.7,143962,2393.76
+barrio,57,La Trinitat Vella,2025-10/2026-09,12 meses,nueva libre,0,,,
+barrio,57,La Trinitat Vella,2025-10/2026-09,12 meses,total,143,61.7,143962,2393.76
+barrio,58,Baró de Viver,2025-10/2026-09,12 meses,usada,33,71.2,,
+barrio,58,Baró de Viver,2025-10/2026-09,12 meses,nueva libre,0,,,
+barrio,58,Baró de Viver,2025-10/2026-09,12 meses,total,33,71.2,,
+barrio,59,El Bon Pastor,2025-10/2026-09,12 meses,usada,159,64.5,205571,3122.27
+barrio,59,El Bon Pastor,2025-10/2026-09,12 meses,nueva libre,3,75.3,151667,2146.71
+barrio,59,El Bon Pastor,2025-10/2026-09,12 meses,total,162,64.8,204288,3099.04
+barrio,60,Sant Andreu,2025-10/2026-09,12 meses,usada,420,76.4,330144,4483.56
+barrio,60,Sant Andreu,2025-10/2026-09,12 meses,nueva libre,119,76.1,495324,6532.53
+barrio,60,Sant Andreu,2025-10/2026-09,12 meses,total,540,76.3,371095,4991.53
+barrio,61,La Sagrera,2025-10/2026-09,12 meses,usada,242,68.1,305018,4626.48
+barrio,61,La Sagrera,2025-10/2026-09,12 meses,nueva libre,0,,,
+barrio,61,La Sagrera,2025-10/2026-09,12 meses,total,242,68.1,305018,4626.48
+barrio,62,El Congrés i els Indians,2025-10/2026-09,12 meses,usada,126,73.7,308569,4256.84
+barrio,62,El Congrés i els Indians,2025-10/2026-09,12 meses,nueva libre,3,90.0,367500,4122.29
+barrio,62,El Congrés i els Indians,2025-10/2026-09,12 meses,total,129,74.0,309612,4254.46
+barrio,63,Navas,2025-10/2026-09,12 meses,usada,170,71.5,309481,4420.94
+barrio,63,Navas,2025-10/2026-09,12 meses,nueva libre,3,80.0,555547,6944.33
+barrio,63,Navas,2025-10/2026-09,12 meses,total,173,71.7,315791,4485.64

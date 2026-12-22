@@ -1,0 +1,91 @@
+ambito,codigo,nombre,trimestre,contratos,alquiler_medio_eur_mes
+ciudad,,Barcelona,2024-T1,9825,1193.41
+ciudad,,Barcelona,2024-T2,7938,1131.75
+ciudad,,Barcelona,2024-T3,7484,1133.33
+ciudad,,Barcelona,2024-T4,7656,1117.39
+distrito,9,Distrito de Sant Andreu,2024-T1,629,939.88
+distrito,9,Distrito de Sant Andreu,2024-T2,508,941.64
+distrito,9,Distrito de Sant Andreu,2024-T3,468,895.22
+distrito,9,Distrito de Sant Andreu,2024-T4,527,897.02
+barrio,57,La Trinitat Vella,2024-T1,34,723.96
+barrio,57,La Trinitat Vella,2024-T2,32,760.52
+barrio,57,La Trinitat Vella,2024-T3,21,677.76
+barrio,57,La Trinitat Vella,2024-T4,56,552.51
+barrio,58,Baró de Viver,2024-T1,2,
+barrio,58,Baró de Viver,2024-T2,1,
+barrio,58,Baró de Viver,2024-T3,3,
+barrio,58,Baró de Viver,2024-T4,2,
+barrio,59,El Bon Pastor,2024-T1,69,679.2
+barrio,59,El Bon Pastor,2024-T2,37,803.7
+barrio,59,El Bon Pastor,2024-T3,42,644.72
+barrio,59,El Bon Pastor,2024-T4,32,772.1
+barrio,60,Sant Andreu,2024-T1,237,957.51
+barrio,60,Sant Andreu,2024-T2,162,927.08
+barrio,60,Sant Andreu,2024-T3,165,884.64
+barrio,60,Sant Andreu,2024-T4,187,911.68
+barrio,61,La Sagrera,2024-T1,148,1016.52
+barrio,61,La Sagrera,2024-T2,141,1023.54
+barrio,61,La Sagrera,2024-T3,118,987.34
+barrio,61,La Sagrera,2024-T4,119,1007.37
+barrio,62,El Congrés i els Indians,2024-T1,53,970.51
+barrio,62,El Congrés i els Indians,2024-T2,53,915.99
+barrio,62,El Congrés i els Indians,2024-T3,45,923.65
+barrio,62,El Congrés i els Indians,2024-T4,48,970.21
+barrio,63,Navas,2024-T1,86,1041.19
+barrio,63,Navas,2024-T2,82,986.93
+barrio,63,Navas,2024-T3,74,972.58
+barrio,63,Navas,2024-T4,83,954.79
+ciudad,,Barcelona,2025-T1,7615,1087.23
+ciudad,,Barcelona,2025-T2,7411,1135.55
+ciudad,,Barcelona,2025-T3,7855,1153.11
+ciudad,,Barcelona,2025-T4,7908,1160.99
+distrito,9,Distrito de Sant Andreu,2025-T1,489,902.1
+distrito,9,Distrito de Sant Andreu,2025-T2,490,942.67
+distrito,9,Distrito de Sant Andreu,2025-T3,610,867.37
+distrito,9,Distrito de Sant Andreu,2025-T4,512,910.95
+barrio,57,La Trinitat Vella,2025-T1,20,632.26
+barrio,57,La Trinitat Vella,2025-T2,16,687.79
+barrio,57,La Trinitat Vella,2025-T3,21,703.42
+barrio,57,La Trinitat Vella,2025-T4,18,706.5
+barrio,58,Baró de Viver,2025-T1,1,
+barrio,58,Baró de Viver,2025-T2,6,536.47
+barrio,58,Baró de Viver,2025-T3,3,
+barrio,58,Baró de Viver,2025-T4,5,
+barrio,59,El Bon Pastor,2025-T1,26,723.91
+barrio,59,El Bon Pastor,2025-T2,35,1057.07
+barrio,59,El Bon Pastor,2025-T3,65,640.94
+barrio,59,El Bon Pastor,2025-T4,25,724.68
+barrio,60,Sant Andreu,2025-T1,197,907.06
+barrio,60,Sant Andreu,2025-T2,204,901.81
+barrio,60,Sant Andreu,2025-T3,229,818.36
+barrio,60,Sant Andreu,2025-T4,180,905.58
+barrio,61,La Sagrera,2025-T1,114,975.11
+barrio,61,La Sagrera,2025-T2,106,1025.93
+barrio,61,La Sagrera,2025-T3,153,966.36
+barrio,61,La Sagrera,2025-T4,140,961.16
+barrio,62,El Congrés i els Indians,2025-T1,60,869.47
+barrio,62,El Congrés i els Indians,2025-T2,46,920.2
+barrio,62,El Congrés i els Indians,2025-T3,47,940.55
+barrio,62,El Congrés i els Indians,2025-T4,70,880.31
+barrio,63,Navas,2025-T1,71,944.04
+barrio,63,Navas,2025-T2,77,982.36
+barrio,63,Navas,2025-T3,92,990.62
+barrio,63,Navas,2025-T4,74,999.39
+ciudad,,Barcelona,2026-T1,8156,1137.35
+ciudad,,Barcelona,2026-T2,7845,1140.89
+distrito,9,Distrito de Sant Andreu,2026-T1,504,934.5
+distrito,9,Distrito de Sant Andreu,2026-T2,515,921.62
+barrio,57,La Trinitat Vella,2026-T1,24,844.47
+barrio,57,La Trinitat Vella,2026-T2,22,681.89
+barrio,58,Baró de Viver,2026-T1,1,
+barrio,58,Baró de Viver,2026-T2,4,
+barrio,59,El Bon Pastor,2026-T1,16,734.76
+barrio,59,El Bon Pastor,2026-T2,44,721.51
+barrio,60,Sant Andreu,2026-T1,208,916.81
+barrio,60,Sant Andreu,2026-T2,218,922.66
+barrio,61,La Sagrera,2026-T1,122,953.35
+barrio,61,La Sagrera,2026-T2,105,1021.9
+barrio,62,El Congrés i els Indians,2026-T1,50,974.58
+barrio,62,El Congrés i els Indians,2026-T2,49,900.25
+barrio,63,Navas,2026-T1,83,997.34
+barrio,63,Navas,2026-T2,73,1000.22
