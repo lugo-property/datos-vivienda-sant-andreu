@@ -175,6 +175,7 @@ E = [Spacer(1, 38 * mm), Paragraph("Precio de la vivienda en Sant Andreu, barrio
   Paragraph(f'Un piso usado de 70 m² construidos cuesta de media unos {es(dist70)} € más en La Sagrera que en la Trinitat Vella. Los dos barrios están en el mismo distrito de Barcelona.', ParagraphStyle("d", parent=P, fontSize=13, leading=20, spaceAfter=16)),
   Paragraph("Edición del 3.er trimestre de 2026, publicada en diciembre de 2026.", P),
   Paragraph("Elaborado por Lugo Property, inmobiliaria con oficina en la calle Segre, 55, en Sant Andreu de Palomar. " + a("https://www.lugoproperty.com/", "www.lugoproperty.com"), P),
+  Paragraph("Las mismas cifras, explicadas para quien vende o compra: " + a(GUIA, "guía de precios de Sant Andreu"), P),
   Spacer(1, 10 * mm), Paragraph("Puedes reutilizar el informe, los gráficos y los CSV con licencia CC BY 4.0, citando a Lugo Property y la fuente de los datos.", C), PageBreak(),
   Paragraph("Cuánto cuesta el piso usado en cada barrio", H),
   Paragraph(f'Entre octubre de 2025 y septiembre de 2026 se inscribieron en el Registro {es(d["compraventas"])} ventas de vivienda usada en el distrito, a {es(d["precio_medio_eur_m2_construido"])} €/m² construido de media. En el conjunto de Barcelona fueron {es(bcn["precio_medio_eur_m2_construido"])} €/m², así que el distrito queda un {dif} % por debajo.', P),
