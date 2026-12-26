@@ -8,13 +8,17 @@ Precio de venta y alquiler medio en los siete barrios del distrito de Sant Andre
 
 Entre octubre de 2025 y septiembre de 2026, el piso usado se vendió a 4.626 €/m² construido de media en La Sagrera y a 2.394 €/m² en la Trinitat Vella. En un piso de 70 m² son unos 156.000 € de diferencia dentro del mismo distrito.
 
+Ese precio, puesto en años de alquiler: 31 en el barrio de Sant Andreu y 16 en la Trinitat Vella. La tabla completa, con una calculadora, está en [Cuántos años de alquiler cuesta un piso en Sant Andreu](https://lugo-property.github.io/datos-vivienda-sant-andreu/).
+
 ## Qué hay aquí
 
 - `datos/compraventas-sant-andreu-por-barrio-2026.csv`: ventas inscritas, superficie media, precio medio y €/m² construido, por barrio, tipo de vivienda y periodo (tres trimestres de 2026 y tres ventanas de doce meses).
 - `datos/alquiler-sant-andreu-por-barrio-2024-2026.csv`: contratos y alquiler medio mensual por barrio y trimestre, desde 2024.
+- `datos/anos-de-alquiler-por-barrio-sant-andreu-2026-t3.csv`: precio medio dividido entre doce meses de alquiler medio, por barrio.
+- `index.html`: la página con la tabla y la calculadora.
 - `graficos/`: gráficos en PNG, en horizontal y en vertical.
 - `informe/`: el resumen en PDF, cinco páginas.
-- `metodo/generar.py`: el programa que convierte los Excel oficiales en estos archivos.
+- `metodo/`: los programas que convierten los Excel oficiales en estos archivos (`generar.py`) y calculan los años de alquiler (`generar_pagina.py`).
 
 Los CSV están en UTF-8, con coma como separador y punto decimal. Una celda vacía significa que la Generalitat no publica ese dato.
 
@@ -62,6 +66,8 @@ Lo prepara [Lugo Property](https://www.lugoproperty.com/), una inmobiliaria fami
 Preu de venda i lloguer mitjà als set barris del districte de Sant Andreu, extrets de les estadístiques oficials de la Generalitat de Catalunya i desats en dos CSV fàcils d'obrir. Edició del 3r trimestre de 2026.
 
 Entre l'octubre de 2025 i el setembre de 2026, el pis de segona mà es va vendre a 4.626 €/m² construït de mitjana a la Sagrera i a 2.394 €/m² a la Trinitat Vella. En un pis de 70 m² són uns 156.000 € de diferència dins del mateix districte.
+
+Amb el que costa un pis de segona mà al barri de Sant Andreu es paguen 31 anys de lloguer mitjà; a la Trinitat Vella, 16. La [taula completa](https://lugo-property.github.io/datos-vivienda-sant-andreu/), en castellà, inclou una calculadora.
 
 A `datos/` hi ha les compravendes i els lloguers; a `graficos/`, els gràfics; a `informe/`, el resum en PDF, en castellà. Una cel·la buida vol dir que la Generalitat no publica aquella dada.
 
