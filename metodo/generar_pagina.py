@@ -61,7 +61,7 @@ footer{{margin-top:56px;padding-top:20px;padding-bottom:48px;border-top:1px soli
 <p class="e">Con lo que cuesta un piso usado en el barrio de Sant Andreu se pagan {mx['anos']:.0f} años de alquiler medio. En la Trinitat Vella, dentro del mismo distrito, {mn['anos']:.0f}. En toda Barcelona salen casi {bcn['anos'] + .1:.0f}.</p>
 <h2>Años de alquiler por barrio</h2>
 <ul class="g" aria-label="Años de alquiler que cuesta un piso usado">{barra}</ul>
-<p class="m">En gris, las medias del distrito y de la ciudad. Baró de Viver no aparece porque la Generalitat no publica su precio ni su alquiler.</p>
+<p class="m">En gris, las medias del distrito y de la ciudad. Baró de Viver no aparece: hubo pocas ventas y muy pocos contratos, y la Generalitat no publica sus medias de este periodo.</p>
 <h2>Prueba con tu piso</h2>
 <form onsubmit="return false">
 <label>Precio del piso (€)<input id="pr" type="number" inputmode="numeric" min="1" step="1000" placeholder="{mx['precio']:.0f}"></label>
