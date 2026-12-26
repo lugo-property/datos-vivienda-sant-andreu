@@ -1,0 +1,9 @@
+ambito,codigo,nombre,periodo_ventas,compraventas,precio_medio_eur,periodo_alquiler,contratos,alquiler_medio_ponderado_eur_mes,anos_de_alquiler
+barrio,60,Sant Andreu,2025-10/2026-09,420,330144,2025-07/2026-06,835,888.92,31.0
+ciudad,,Barcelona,2025-10/2026-09,14142,412110,2025-07/2026-06,31764,1148.01,29.9
+barrio,62,El Congrés i els Indians,2025-10/2026-09,126,308569,2025-07/2026-06,216,919.76,28.0
+barrio,61,La Sagrera,2025-10/2026-09,242,305018,2025-07/2026-06,520,973.12,26.1
+distrito,9,Distrito de Sant Andreu,2025-10/2026-09,1293,283096,2025-07/2026-06,2141,906.64,26.0
+barrio,63,Navas,2025-10/2026-09,170,309481,2025-07/2026-06,322,996.54,25.9
+barrio,59,El Bon Pastor,2025-10/2026-09,159,205571,2025-07/2026-06,150,688.54,24.9
+barrio,57,La Trinitat Vella,2025-10/2026-09,143,143962,2025-07/2026-06,85,738.33,16.2
